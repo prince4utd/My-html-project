@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio</title>
+</head>
+<body>
+
+    <!-- 1. NAVBAR SECTION -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HOME SECTION (Intro with Audio) -->
+        <section id="home">
+            <h1>CHUKWU PRINCE PATRICK</h1>
+            <p>Listen to my introduction:</p>
+            <audio controls>
+                <source src="intro-audio.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+
+        <hr>
+
+        <!-- 2. ABOUT SECTION -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I am a passionate developer focused on creating semantic and accessible web experiences.</p>
+            <h3>My Skills</h3>
+            <ul>
+                <li>HTML5 & Semantic Tagging</li>
+                <li>CSS3 Flexbox/Grid</li>
+                <li>JavaScript Development</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <!-- WORK SECTION (Video & Local Links) -->
+        <section id="work">
+            <h2>My Work</h2>
+            <p>Watch a demo of my latest project:</p>
+            <video width="320" height="240" controls>
+                <source src="project-demo.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <h3>Project Links</h3>
+            <ol>
+                <li><a href="project1.html">E-commerce Platform</a></li>
+                <li><a href="project2.html">Weather Dashboard</a></li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <!-- RESUME SECTION (Table) -->
+        <section id="resume">
+            <h2>Resume</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Year</th>
+                        <th>Company</th>
+                        <th>Role</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2021 - Present</td>
+                        <td>Meganet Communications Ltd.</td>
+                        <td>Lead Developer</td>
+                    </tr>
+                    <tr>
+                        <td>2018 - 2020</td>
+                        <td>Tech Studios</td>
+                        <td>Junior Designer</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- CONTACT SECTION (HTML Form) -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form action="#" method="POST">
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="4" cols="30"></textarea><br><br>
+
+                <input type="submit" value="Send Message">
+            </form>
+        </section>
+    </main>
+
+    <!-- 3. FOOTER SECTION -->
+    <footer>
+        <p>&copy; 2024 Chukwu Prince Patrick. All rights reserved.</p>
+        <p>Follow me on <a href="https://linkedin.com">LinkedIn</a></p>
+    </footer>
+
+</body>
+</html>
